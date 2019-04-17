@@ -27,7 +27,7 @@ If not, it will take the default of T.
 
 In order to use it, the only thing you will need to do is to use the hided value _Value_ var inside. For example:
 
-_Debug.Log(hidedValueVar.Value);_
+`Debug.Log(hidedValueVar.Value);`
 
 The get and set it has will do the rest. This will also work when setting values.
 
