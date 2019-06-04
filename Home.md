@@ -14,5 +14,6 @@ If you are having any troubles or need help, you can use the issues tab or email
 # Games that use Framework-Goat
 * Witchcraft (Steam: https://store.steampowered.com/app/577000/Witchcraft/)
 * Unblocky (PlayStore: https://play.google.com/store/apps/details?id=com.MonoFlauta.Unlocky)
+* Stickerboy (Playstore: https://play.google.com/store/apps/details?id=com.OffnungszeitenBuch.StickerBoy)
 * Blight (For PC: https://monoflauta.itch.io/blight)
 * Skeleball (Web at Itch.io: https://shoze.itch.io/skeleballs)
